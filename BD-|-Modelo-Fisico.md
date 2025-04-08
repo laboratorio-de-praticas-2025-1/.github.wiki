@@ -1,3 +1,3 @@
 
 Para utilizar o arquivo basta, alterar a extensao para .sql e executar em sua máquina
-[lp.txt](https://github.com/user-attachments/files/19639866/lp.txt)
+[lp.txt](https://github.com/user-attachments/files/19642052/lp.txt)
