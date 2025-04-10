@@ -5,4 +5,5 @@ Para utilizar o arquivo basta, alterar a extensao para .sql e executar em sua m√
 
 [inserts.txt](https://github.com/user-attachments/files/19696684/inserts.txt)
 
-[Uploading lp_bd.txt‚Ä¶]()
+
+[lp_bd.txt](https://github.com/user-attachments/files/19696688/lp_bd.txt)
