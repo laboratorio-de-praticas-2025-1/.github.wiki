@@ -10,29 +10,29 @@
 <h1 align="center">Votação</h1>
 
 ## Índice
-- [📖 Descrição do Projeto](#📖-descrição-do-projeto)
-- [🛠️ Tecnologias e Ferramentas Utilizadas](#🛠️-tecnologias-e-ferramentas-utilizadas)
-- [⚙️ Como Rodar a Votação](#⚙️-como-rodar-a-votação)
-    - [🔧 Pré-requisitos com Docker](#🔧-pré-requisitos-com-docker)
-    - [🚀 Instalação e Execução](#🚀-instalação-e-execução)
-    - [🔧 Pré-requisitos sem Docker](#🔧-pré-requisitos-sem-docker)
-- [🔍 Entendendo o Sistema](#🔍-entendendo-o-sistema)
-    - [🎓 Votação dos Representantes](#🎓-votação-dos-representantes)
-    - [🏆 Votação dos Projetos por Visitantes](#🏆-votação-dos-projetos-por-visitantes)
-    - [🏆 Votação dos Projetos por Avaliadores Externos](#🏆-votação-dos-projetos-por-avaliadores-externos)
-    - [🗳️ Tela de Votação](#🗳️-tela-de-votação)
-- [🧱 Arquitetura](#🧱-arquitetura)
-    - [✨ Estrutura de Pastas Front end](#✨-estrutura-de-pastas-front-end)
-    - [⚙️ Estrutura de Pastas Back end](#⚙️-estrutura-de-pastas-back-end)
-    - [🔄 Fluxo de Dados](#🔄-fluxo-de-dados)
-    - [🏗️ Diagrama de Arquitetura](#🏗️-diagrama-de-arquitetura)
-- [📖 Documentação da API](#📖-documentação-da-api)
-    - [📍 Endpoints](#📍-endpoints)
+- [📖 Descrição do Projeto](#-descrição-do-projeto)
+- [🛠️ Tecnologias e Ferramentas Utilizadas](#-tecnologias-e-ferramentas-utilizadas)
+- [⚙️ Como Rodar a Votação](#-como-rodar-a-votação)
+    - [🔧 Pré-requisitos com Docker](#-pré-requisitos-com-docker)
+    - [🚀 Instalação e Execução](#-instalação-e-execução)
+    - [🔧 Pré-requisitos sem Docker](#-pré-requisitos-sem-docker)
+- [🔍 Entendendo o Sistema](#-entendendo-o-sistema)
+    - [🎓 Votação dos Representantes](#-votação-dos-representantes)
+    - [🏆 Votação dos Projetos por Visitantes](#-votação-dos-projetos-por-visitantes)
+    - [🏆 Votação dos Projetos por Avaliadores Externos](#-votação-dos-projetos-por-avaliadores-externos)
+    - [🗳️ Tela de Votação](#-tela-de-votação)
+- [🧱 Arquitetura](#-arquitetura)
+    - [✨ Estrutura de Pastas Front end](#-estrutura-de-pastas-front-end)
+    - [⚙️ Estrutura de Pastas Back end](#-estrutura-de-pastas-back-end)
+    - [🔄 Fluxo de Dados](#-fluxo-de-dados)
+    - [🏗️ Diagrama de Arquitetura](#-diagrama-de-arquitetura)
+- [📖 Documentação da API](#-documentação-da-api)
+    - [📍 Endpoints](#-endpoints)
         - [**Votação Pública**](#votação-pública)
         - [**Votação Interna**](#votação-interna)
-    - [📝 Swagger](#📝-swagger)
-- [📝 Licença](#📝-licença)
-- [👥 Autores](#👥-autores)
+    - [📝 Swagger](#-swagger)
+- [📝 Licença](#-licença)
+- [👥 Autores](#-autores)
 
 ## 📖 Descrição do Projeto
 
@@ -40,13 +40,13 @@ Este projeto consiste no desenvolvimento de um sistema de votação para a facul
 
 - **Votação interna e segura** para escolha de representantes de turma.
 <center>
-<img src="image.png" alt="alt text" style="width: 45%;"/>
+<img src="https://raw.githubusercontent.com/laboratorio-de-praticas/votacao-fe/refs/heads/main/image.png" alt="alt text" style="width: 45%;"/>
 </center>
 
 - **Votação pública** para eleger o melhor projeto das feiras tecnológicas **FTX e HubTec**.
 <div style="display: flex; justify-content: center; gap: 10px;">
-    <img src="image-1.png" alt="alt text" style="width: 45%;"/>
-    <img src="image-2.png" alt="alt text" style="width: 45%;"/>
+    <img src="https://raw.githubusercontent.com/laboratorio-de-praticas/votacao-fe/refs/heads/main/image-1.png" alt="alt text" style="width: 45%;"/>
+    <img src="https://raw.githubusercontent.com/laboratorio-de-praticas/votacao-fe/refs/heads/main/image-2.png" alt="alt text" style="width: 45%;"/>
 </div>
 
 O sistema deve ser seguro, acessível e funcional tanto para usuários internos (alunos e professores) quanto para o público externo. Além disso, o sistema contará com **dashboards e relatórios** detalhados para garantir transparência e permitir auditorias.
@@ -582,7 +582,7 @@ Este projeto está licenciado sob a licença **MIT**. Isso significa que você p
 ---
 
 ## 👥 Autores
-![alt text](image-3.png)
+<img src="https://raw.githubusercontent.com/laboratorio-de-praticas/votacao-fe/refs/heads/main/image-3.png" alt="Autores"/>
 
 ---
 
